@@ -35,7 +35,6 @@ Use it only on networks you own or have permission to analyze.
 
 ---
 
-## Installation
+## Screenshot
 
-```bash
-pip install -r requirements.txt
+![screenshot](Screenshot 2026-04-10 232550)
